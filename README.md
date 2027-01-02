@@ -107,14 +107,7 @@ flowchart LR
 
 # Github Stats
 
-<div align="center">
 
-<a href="https://github.com/Eshtha"><img height="165" src="https://github-readme-stats.vercel.app/api?username=Eshtha&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=8A2BE2&text_color=C9D1D9&ring_color=00F7FF" alt="GitHub activity overview for Eshtha" /></a>
-<a href="https://github.com/Eshtha"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eshtha&layout=compact&hide_border=true&bg_color=0D1117&title_color=00F7FF&text_color=C9D1D9" alt="Most-used languages in Eshtha's public repositories" /></a>
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
 #  STREAK STATS
 
